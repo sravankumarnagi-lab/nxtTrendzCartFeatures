@@ -1,0 +1,78 @@
+/* Write your CSS here */
+.cart-summary-container {
+  background-color: #ffffff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 16px 0px #eaebed;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+@media screen and (min-width: 768px) {
+  .cart-summary-container {
+    align-items: flex-end;
+  }
+}
+
+.order-total-text {
+  font-family: 'Roboto';
+  font-size: 16px;
+  font-weight: 500;
+  color: #171f46;
+  margin: 0 0 8px 0;
+}
+
+@media screen and (min-width: 768px) {
+  .order-total-text {
+    font-size: 20px;
+  }
+}
+
+.total-amount {
+  font-weight: 700;
+  color: #0b69ff;
+}
+
+.items-count {
+  font-family: 'Roboto';
+  font-size: 14px;
+  color: #616e7c;
+  margin: 0 0 16px 0;
+}
+
+@media screen and (min-width: 768px) {
+  .items-count {
+    font-size: 16px;
+  }
+}
+
+.checkout-button {
+  background-color: #0b69ff;
+  color: #ffffff;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-bottom: 12px;
+  transition: background-color 0.2s;
+}
+
+.checkout-button:hover {
+  background-color: #0956cc;
+}
+
+.remove-all-button {
+  background-color: transparent;
+  color: #ff0b37;
+  font-family: 'Roboto';
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+}
